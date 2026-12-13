@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apply to the Lumiere Research Scholar Program</title>
+<meta name="description" content="Work 1:1 with a PhD mentor and publish your own research paper. Apply to the Lumiere Research Scholar Program in about 8 minutes.">
+<style>
+@font-face { font-family: 'Lexend Deca'; src: url(fonts/lexend-deca.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Mulish'; src: url(fonts/mulish.woff2) format('woff2'); font-weight: 200 1000; font-display: swap; }
+:root {
+  color-scheme: light;
+  --crimson: #d71344; --crimson-dk: #b9083e; --navy: #07074e;
+  --ink: #141414; --ink-2: #4a4a4a; --muted: #6b6b70; --line: #e6e6e9; --bg: #fafafa; --tile: #f1f1f3;
+  --head: 'Lexend Deca', system-ui, sans-serif; --body: 'Mulish', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+#apply { scroll-margin-top: 84px; }
+body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg); font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { font-family: var(--head); font-weight: 400; line-height: 1.15; margin: 0; }
+p { margin: 0; }
+a { color: inherit; }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+section { padding: 84px 0; }
+section.white { background: #fff; }
+.eyebrow { font-family: var(--head); text-transform: uppercase; letter-spacing: .22em; font-size: 13px; color: var(--crimson-dk); }
+.center { text-align: center; }
+.h2 { font-size: clamp(28px, 3.8vw, 40px); color: var(--ink); margin-top: 14px; }
+.lede { color: var(--ink-2); max-width: 680px; margin: 14px auto 0; }
+.rule { width: 72px; height: 2px; background: var(--ink); margin: 0 auto; }
+.btn { display: inline-flex; align-items: center; gap: 10px; font-family: var(--head); font-size: 16px; text-decoration: none; background: var(--crimson); color: #fff; padding: 14px 26px; border-radius: 6px; border: 0; cursor: pointer; transition: background .15s; }
+.btn:hover { background: var(--crimson-dk); }
+.btn.line { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+.btn.line:hover { background: var(--tile); }
+.btn svg { width: 16px; height: 16px; }
+
+/* nav */
+nav { position: sticky; top: 0; z-index: 10; background: rgba(255,255,255,.94); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.wordmark { font-family: var(--head); font-size: 17px; letter-spacing: .02em; text-decoration: none; color: var(--ink); }
+.wordmark .logo { display: block; height: 36px; width: auto; }
+nav .links { display: flex; align-items: center; gap: 26px; }
+nav .links a:not(.btn) { color: var(--ink-2); text-decoration: none; font-size: 15px; }
+nav .links a:not(.btn):hover { color: var(--ink); }
+nav .btn { padding: 9px 18px; font-size: 14px; }
+@media (max-width: 760px) { nav .links a:not(.btn) { display: none; } }
+
+/* hero */
+.hero { background: #fff; padding: 72px 0 80px; border-bottom: 1px solid var(--line); }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+@media (max-width: 920px) { .hero-grid { grid-template-columns: 1fr; gap: 40px; } }
+.hero h1 { font-size: clamp(40px, 5.2vw, 64px); letter-spacing: -.005em; margin-top: 14px; line-height: 1.05; }
+.hero .sub { font-size: clamp(19px, 2vw, 22px); color: var(--ink-2); margin-top: 18px; max-width: 520px; }
+.hero .cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px; margin-top: 30px; }
+.deadline { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; color: var(--ink-2); }
+.deadline b { color: var(--ink); }
+.deadline i { width: 8px; height: 8px; border-radius: 50%; background: var(--crimson); }
+.hero-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 32px; margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--line); }
+.hero-stats div { display: grid; gap: 2px; }
+.hero-stats b { font-family: var(--head); font-weight: 500; font-size: 28px; color: var(--crimson); line-height: 1.1; }
+.hero-stats span { font-size: 14px; color: var(--muted); max-width: 220px; }
+
+/* video */
+.video-col { display: grid; gap: 12px; }
+.video-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.video-head b { font-family: var(--head); font-weight: 500; letter-spacing: 0; text-transform: none; font-size: 16px; color: var(--ink); }
+.video { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; background: #ececef; box-shadow: 0 20px 50px rgba(20,20,40,.12); }
+.video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.video button.play { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; padding: 0; background: linear-gradient(160deg, #f4f4f6, #e4e4e8); cursor: pointer; color: var(--ink); }
+.video .pbtn { position: absolute; left: 50%; top: 50%; width: 80px; height: 80px; margin: -40px 0 0 -40px; border-radius: 50%; background: var(--crimson); display: grid; place-items: center; transition: transform .2s, background .2s; box-shadow: 0 10px 30px rgba(215,19,68,.3); }
+.video button.play:hover .pbtn { transform: scale(1.06); background: var(--crimson-dk); }
+.video .pbtn svg { width: 26px; height: 26px; margin-left: 5px; }
+.video .label { position: absolute; left: 0; right: 0; bottom: 22px; text-align: center; font-family: var(--head); font-size: 15px; color: var(--ink-2); }
+.vnote { position: absolute; left: 50%; bottom: 18px; transform: translateX(-50%); background: #fff; color: var(--ink); font-size: 14px; padding: 10px 16px; border-radius: 6px; white-space: nowrap; box-shadow: 0 4px 16px rgba(0,0,0,.08); }
+.vnote a { color: var(--crimson); font-weight: 700; }
+.video-cap { font-size: 14px; color: var(--muted); }
+
+/* apply */
+.apply-grid { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 56px; align-items: start; }
+@media (max-width: 880px) { .apply-grid { grid-template-columns: 1fr; gap: 32px; } }
+.apply-side .h2 { margin-top: 10px; }
+.apply-side .lede { margin: 12px 0 0; }
+.apply-side ol { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 14px; counter-reset: s; }
+.apply-side li { counter-increment: s; display: grid; grid-template-columns: 34px 1fr; gap: 12px; color: var(--ink-2); font-size: 15px; }
+.apply-side li::before { content: counter(s); width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--crimson); color: var(--crimson); font-family: var(--head); font-size: 13px; display: grid; place-items: center; }
+.apply-side li b { color: var(--ink); display: block; }
+.formcard { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 28px; min-height: 420px; }
+.formcard iframe { width: 100%; border: 0; min-height: 520px; }
+.fallback { margin-top: 14px; font-size: 14px; color: var(--ink-2); }
+.fallback a { color: var(--crimson); font-weight: 700; }
+.preview { display: grid; gap: 10px; }
+.preview .note { font-size: 14px; color: var(--ink-2); background: var(--bg); border-left: 3px solid var(--crimson); padding: 10px 14px; margin-bottom: 8px; }
+.preview .q { font-weight: 700; font-size: 15px; margin-top: 6px; }
+.preview .f { height: 42px; border: 1px solid var(--line); border-radius: 6px; background: #fbfbfd; }
+
+
+/* tiles */
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+@media (max-width: 900px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { background: var(--tile); border-radius: 8px; padding: 30px 20px; text-align: center; display: grid; align-content: start; gap: 12px; }
+.tile .n { font-family: var(--head); font-weight: 600; font-size: clamp(34px, 4vw, 48px); line-height: 1; color: var(--crimson-dk); }
+.tile p { color: var(--ink-2); font-size: 15px; line-height: 1.45; }
+.tile.key { background: #fff; box-shadow: inset 0 0 0 1px var(--line); }
+
+/* logos */
+.logos { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 36px 64px; margin-top: 36px; }
+.logos img { display: block; height: auto; }
+.press-block { padding: 64px 0; text-align: center; }
+.press-block + .press-block { border-top: 0; }
+
+/* process */
+.stages { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 48px; }
+@media (max-width: 900px) { .stages { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .stages { grid-template-columns: 1fr; } }
+.stage { background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 26px; }
+.stage .num { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--crimson); color: #fff; font-family: var(--head); font-size: 14px; font-weight: 600; line-height: 1; }
+.proof-head { margin-bottom: 40px; }
+.stage h3 { font-size: 19px; margin: 14px 0 10px; }
+.stage p { font-size: 15px; color: var(--ink-2); }
+
+/* reviews */
+.rating { margin-top: 22px; color: var(--navy); font-size: 18px; }
+.rating .stars { letter-spacing: 2px; }
+.quotes { columns: 3 300px; column-gap: 20px; margin-top: 44px; text-align: left; }
+.quote { break-inside: avoid; margin: 0 0 20px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 26px; }
+.quote .uni { display: block; height: 30px; width: auto; max-width: 75%; object-fit: contain; object-position: left center; margin: 0 0 14px; mix-blend-mode: multiply; }
+.quote .uni.slim { height: 22px; }
+.quote .school { font-family: var(--head); font-size: 12px; text-transform: uppercase; letter-spacing: .12em; color: var(--crimson-dk); }
+.quote blockquote { margin: 12px 0 16px; font-size: 16px; color: var(--ink); }
+.quote cite { font-style: normal; font-weight: 700; font-size: 15px; color: var(--ink); }
+.quote.feature { background: var(--tile); border-color: var(--tile); }
+
+/* final */
+.final { text-align: center; background: #fff; }
+.final h2 { font-size: clamp(28px, 4vw, 44px); }
+.final p { color: var(--ink-2); margin: 14px auto 28px; }
+footer { background: var(--bg); border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; padding: 32px 0; }
+footer .wrap { display: grid; gap: 12px; }
+footer .top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+footer a { color: var(--ink); }
+footer .disc { font-size: 12px; max-width: 820px; }
+
+/* form preview */
+.fp { display: grid; gap: 20px; }
+.fp-note { font-size: 14px; color: var(--ink-2); background: var(--bg); border-left: 3px solid var(--crimson); padding: 10px 14px; }
+.fp-note a { color: var(--crimson); font-weight: 700; white-space: nowrap; }
+.fp-top { display: flex; align-items: center; gap: 16px; }
+.fp-bar { flex: 1; height: 6px; border-radius: 3px; background: var(--tile); overflow: hidden; }
+.fp-bar i { display: block; height: 100%; background: var(--crimson); transition: width .25s; }
+.fp-toggle { font: inherit; font-size: 14px; color: var(--crimson-dk); background: none; border: 0; cursor: pointer; padding: 4px 0; text-decoration: underline; text-underline-offset: 3px; }
+.fp-page { display: grid; gap: 22px; }
+.fp.all .fp-page + .fp-page { border-top: 1px solid var(--line); padding-top: 28px; margin-top: 8px; }
+.fp-ptitle { font-family: var(--head); font-size: 22px; color: var(--ink); display: grid; gap: 4px; }
+.fp-ptitle span { font-family: var(--body); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.fp-text { color: var(--ink-2); font-size: 15px; }
+.fp-q { display: grid; gap: 8px; }
+.fp-q[hidden], .fp-page[hidden] { display: none; }
+.fp-title { font-weight: 700; font-size: 16px; }
+.fp-title b { color: var(--crimson); font-weight: 700; }
+.fp-help { font-size: 14px; color: var(--muted); line-height: 1.5; }
+.fp-help a { color: var(--crimson); }
+.fp-cond { font-size: 12px; text-transform: uppercase; letter-spacing: .1em; color: var(--crimson-dk); }
+.fp input[type=text], .fp input[type=email], .fp input[type=tel], .fp input[type=search], .fp select, .fp textarea { width: 100%; font: inherit; font-size: 15px; color: var(--ink); background: #fff; border: 1px solid #d6d6db; border-radius: 8px; padding: 11px 12px; }
+.fp textarea { resize: vertical; min-height: 120px; }
+.fp input:focus, .fp select:focus, .fp textarea:focus { outline: 2px solid rgba(215,19,68,.35); border-color: var(--crimson); }
+.fp-count { font-size: 12px; color: var(--muted); text-align: right; }
+.fp-radios { display: grid; gap: 8px; }
+.fp-opt { display: flex; gap: 10px; align-items: flex-start; border: 1px solid #d6d6db; border-radius: 8px; padding: 11px 12px; cursor: pointer; font-size: 15px; }
+.fp-opt input { margin-top: 4px; accent-color: var(--crimson); }
+.fp-opt:has(input:checked) { border-color: var(--crimson); background: #fff5f7; }
+.fp-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.fp-chip { position: relative; cursor: pointer; }
+.fp-chip input { position: absolute; opacity: 0; pointer-events: none; }
+.fp-chip span { display: inline-block; font-size: 14px; border: 1px solid #d6d6db; border-radius: 999px; padding: 6px 13px; background: #fff; }
+.fp-chip input:checked + span { border-color: var(--crimson); background: var(--crimson); color: #fff; }
+.fp-chip input:disabled + span { opacity: .45; cursor: not-allowed; }
+.fp-chip input:focus-visible + span { outline: 3px solid var(--crimson); outline-offset: 2px; }
+.fp-multi { display: grid; gap: 8px; }
+.fp-list { max-height: 200px; overflow-y: auto; border: 1px solid #d6d6db; border-radius: 8px; padding: 6px 12px; display: grid; gap: 2px; font-size: 15px; }
+.fp-list label { display: flex; gap: 8px; align-items: center; padding: 3px 0; cursor: pointer; }
+.fp-list label[hidden] { display: none; }
+.fp-list input { accent-color: var(--crimson); }
+.fp-picked { font-size: 13px; color: var(--muted); }
+.fp-nav { display: flex; justify-content: space-between; gap: 12px; }
+.fp-nav .fp-next { margin-left: auto; }
+.fp-nav [hidden] { display: none; }
+.fp-thanks h3 { font-size: 24px; }
+.fp-thanks p { color: var(--ink-2); font-size: 15px; }
+.fp-sent { font-size: 13px; color: var(--muted); }
+:focus-visible { outline: 3px solid var(--crimson); outline-offset: 3px; }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="wordmark" href="#top"><img class="logo" src="logos/lumiere-logo.png" alt="Lumiere Education" width="640" height="173"></a>
+    <div class="links">
+      <a href="#proof">Results</a>
+      <a href="#process">Application process</a>
+      <a href="#reviews">Reviews</a>
+      <a class="btn apply-link" href="#apply">Apply now</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow">Founded by Harvard and Oxford researchers</div>
+      <h1>Do research in high school</h1>
+      <p class="sub">Work 1:1 with a PhD mentor and publish your own research paper.</p>
+      <div class="cta">
+        <a class="btn apply-link" href="#apply">Apply now <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="deadline"><i></i><span>Winter cohort: apply by <b>December 27</b></span></div>
+      </div>
+      <div class="hero-stats">
+        <div><b>10,000+</b><span>students mentored 1:1</span></div>
+        <div><b>14</b><span>students admitted to Harvard, Class of 2030</span></div>
+        <div><b>10</b><span>students named ISEF finalists in 2026</span></div>
+        <div><b>80%</b><span>of student papers published in peer-reviewed journals</span></div>
+      </div>
+    </div>
+    <div class="video-col">
+      <div class="video-head"><b>Lumiere Research Scholar Program</b><span>Watch</span></div>
+      <div class="video" id="video">
+        <button class="play" id="play" aria-label="Play the Lumiere Research Scholar Program video">
+          <span class="pbtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l14-8.5z" fill="#fff"/></svg></span>
+        </button>
+        <div class="vnote" id="vnote" hidden>The video plays here on the website. <a href="https://vimeo.com/1248970795/a2b90fd7ab" target="_blank" rel="noopener">Watch it on Vimeo</a></div>
+      </div>
+      <div class="video-cap">How it works, from the Lumiere co-founder</div>
+    </div>
+  </div>
+</header>
+
+<section id="apply">
+  <div class="wrap apply-grid">
+    <div class="apply-side">
+      <div class="eyebrow">Winter cohort, deadline December 27</div>
+      <h2 class="h2">Apply</h2>
+      <p class="lede">The form has five short screens.</p>
+      <ol>
+        <li><span><b>About you</b>Your name, contact details and grade.</span></li>
+        <li><span><b>School and family</b>Your school, GPA, country, and a parent or guardian.</span></li>
+        <li><span><b>Your program</b>The program and cohort that suit you.</span></li>
+        <li><span><b>Your research</b>The fields you want to explore, and why you are a strong fit.</span></li>
+        <li><span><b>Last step</b>How you found Lumiere, and anything else we should know.</span></li>
+      </ol>
+    </div>
+    <div>
+      <div class="formcard" id="formbox">
+        <iframe id="tally" data-tally-src="https://tally.so/embed/WJAPRa?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" loading="lazy" title="Lumiere Research Scholar Application"></iframe>
+      </div>
+      <p class="fallback">Form not loading? <a class="apply-link" href="https://growth.lumiere-education.com/application" target="_blank" rel="noopener">Open the application in a new tab</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="proof" class="white">
+  <div class="wrap">
+    <div class="center proof-head">
+      <div class="eyebrow">Results</div>
+      <h2 class="h2">What our students achieve</h2>
+    </div>
+    <div class="tiles">
+      <div class="tile key"><div class="n">14</div><p>students admitted to Harvard, Class of 2030</p></div>
+      <div class="tile key"><div class="n">4x</div><p>more likely to be admitted to an Ivy League school than the average applicant (20% vs. 5%)</p></div>
+      <div class="tile key"><div class="n">78%</div><p>of students continued research in college</p></div>
+      <div class="tile key"><div class="n">80%</div><p>of student papers published in peer-reviewed journals</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="press-block">
+  <div class="wrap">
+    <div class="rule"></div>
+    <div class="eyebrow" style="margin-top:56px">Our founders are covered in</div>
+    <div class="logos">
+      <img src="logos/forbes.png" width="152" alt="Forbes">
+      <img src="logos/hbr.png" width="62" alt="Harvard Business Review">
+      <img src="logos/bbc.png" width="170" alt="BBC">
+      <img src="logos/economist.png" width="96" alt="The Economist">
+    </div>
+  </div>
+</div>
+<div class="press-block">
+  <div class="wrap">
+    <div class="rule"></div>
+    <div class="eyebrow" style="margin-top:56px">Our students have published in 50+ journals, including</div>
+    <div class="logos">
+      <img src="logos/isef.png" width="95" alt="ISEF, a program of Society for Science and the Public">
+      <img src="logos/intersect.png" width="182" alt="Intersect, the Stanford Journal of Science, Technology, and Society">
+      <img src="logos/cusj.png" width="139" alt="CUSJ, Columbia Undergraduate Science Journal">
+      <img src="logos/ieee.png" width="164" alt="IEEE">
+    </div>
+    <div class="rule" style="margin-top:56px"></div>
+  </div>
+</div>
+
+<section id="process" class="white">
+  <div class="wrap">
+    <div class="center">
+      <h2 class="h2">How to join Lumiere</h2>
+    </div>
+    <div class="stages">
+      <div class="stage">
+        <span class="num" aria-hidden="true">1</span><h3>Apply online</h3>
+        <p>Takes about 8 minutes. Submit before your cohort's deadline.</p>
+      </div>
+      <div class="stage">
+        <span class="num" aria-hidden="true">2</span><h3>Interview</h3>
+        <p>If shortlisted, talk through your research ideas with our team.</p>
+      </div>
+      <div class="stage">
+        <span class="num" aria-hidden="true">3</span><h3>Get matched</h3>
+        <p>We pair you with a PhD mentor in your field and send your decision.</p>
+      </div>
+      <div class="stage">
+        <span class="num" aria-hidden="true">4</span><h3>Start research</h3>
+        <p>Confirm your mentor, finish enrollment, and begin.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap center">
+    <div class="eyebrow">Real reviews, real students</div>
+    <h2 class="h2">What our students say</h2>
+    <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span> Rated 4.7 "Excellent" from 319 reviews on Trustpilot</p>
+    <div class="quotes" id="quotes"></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>Winter applications close December 27</h2>
+    <p>Takes about 8 minutes. Every application is read by our admissions team.</p>
+    <a class="btn apply-link" href="#apply">Start your application <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="top">
+      <span class="wordmark">Lumiere Education</span>
+      <span>Questions? <a href="mailto:admissions@lumiere.education">admissions@lumiere.education</a></span>
+    </div>
+    <p class="disc">Lumiere Education is an independent program. We are not affiliated with, endorsed by, or acting on behalf of any university. Outcomes are not guaranteed. Every student's journey is unique, and results depend on personal effort, individual profiles, and college decisions.</p>
+  </div>
+</footer>
+
+
+<script>
+{
+  const quotes = [
+ {
+  "s": "Princeton University, Class of 2026",
+  "n": "Lily Ashraf",
+  "f": true,
+  "q": "Lumiere truly helped me a lot! The admissions office at Princeton called my mentor and asked him questions about me. Because the university values research a lot, I got in! Thank you so much because with this program and this chance I would never ever be able to attend and get a full ride."
+ },
+ {
+  "s": "University of Pennsylvania, Class of 2026",
+  "n": "Riya Maiya",
+  "f": false,
+  "q": "I highlighted my Lumiere experience to show demonstrated interest, leveraged the knowledge in my interviews, and used the recommendation letter for all my applications. Lumiere helped me narrow down exactly what I was interested in, and as a result, I was accepted Early Decision into Penn! I couldn't have done it without their help."
+ },
+ {
+  "s": "University of California, Berkeley, Class of 2026",
+  "n": "Théo Abramo",
+  "f": false,
+  "q": "Thanks to my incredible MIT Ph.D. mentor at Lumiere, I published a research paper on AI geopolitics without sacrificing my school commitments. The continuous support with my research and college applications made navigating academia an amazing experience. I highly recommend this flexible program to any motivated student!"
+ },
+ {
+  "s": "Boston University, Class of 2026",
+  "n": "Keqi Zhang",
+  "f": false,
+  "q": "Doing research on misinformation through Lumiere perfectly aligned with Boston University's Media Science major and helped my application stand out. I leveraged my experience, writing skills, and passion for research in my supplemental essays. Thank you for this fantastic opportunity to experience academic research firsthand!"
+ },
+ {
+  "s": "University of Southern California, Class of 2026",
+  "n": "Anusha Madapura",
+  "f": false,
+  "q": "My interdisciplinary research at Lumiere gave me a unique edge for my college applications. It allowed me to seamlessly weave my dual interests in biology and music into my essays, and it resulted in a tremendous recommendation letter from my mentor that highlighted my readiness for university-level research."
+ },
+ {
+  "s": "Cornell University, Class of 2029",
+  "n": "Abi Kizza",
+  "f": false,
+  "q": "Guided by my mentor, I merged biology and psychology to research pediatric brain tumors, inspired by my late aunt. This project achieved academic depth and personal significance and stood out as a centerpiece on my applications. My paper was also published in the Curieux Academic Journal."
+ },
+ {
+  "s": "Harvard University, Class of 2029",
+  "n": "Leonard Walletzky",
+  "f": true,
+  "q": "Lumiere enabled me to research the gene expression of autism, something I feel deeply about because of my brother. My mentor prepared me relentlessly for every stage of ISEF, giving me the confidence to advance through multiple rounds. I'm thrilled to continue this work at Harvard."
+ },
+ {
+  "s": "Yale University, Class of 2029",
+  "n": "Avni Kaur Chadha",
+  "f": false,
+  "q": "Studying police legislation in India let me turn my interest in law into a real academic project. My mentor, an Oxford Ph.D. candidate, helped me trace the historical roots of colonial policing with a global perspective while keeping it rooted in the Indian context I care deeply about. That paper became a key part of my Yale application."
+ },
+ {
+  "s": "University of Southern California, Class of 2029",
+  "n": "Jordan Silver",
+  "f": false,
+  "q": "After tearing my LCL, I became fascinated by how exercise shapes brain healing. Lumiere allowed me to explore neuroplasticity and its role in preventing neurodegenerative disease. My mentor helped me narrow a broad idea into a focused paper. I referenced this research directly in my essays, which helped me stand out as a motivated applicant for USC's Human Biology program."
+ },
+ {
+  "s": "New York University, Class of 2029",
+  "n": "Yiting (Ariel) Jiang",
+  "f": false,
+  "q": "I've always loved dance, and my research let me explore it as a social and cultural communication tool rooted in human history. My mentor helped me focus my broad interest in psychology and movement into a study of dance's role across South American cultures. That project helped me articulate exactly why I want to study Media, Culture, and Communications at NYU."
+ },
+ {
+  "s": "Stanford University, Class of 2029",
+  "n": "Shiven Jain",
+  "f": false,
+  "q": "My research compared the representation of post-colonial identity in Indian and African cinema. Working with my mentor, we bonded over our shared backgrounds, which sharpened my research question and helped me find the bigger themes linking both industries. I built my Stanford application around this interdisciplinary thinking."
+ },
+ {
+  "s": "Columbia University, Class of 2030",
+  "n": "Sofia Berkshire",
+  "f": false,
+  "q": "My research merged my love for dance and art history into a study of Baroque visual language in Pier Paolo Pasolini's films. My mentor was a Yale Ph.D. candidate who introduced me to new theorists and helped me navigate material only available in Italian. Her recommendation letter made a real difference, and I wrote extensively about this project in my Columbia supplements to highlight my passion for art history."
+ },
+ {
+  "s": "Stanford University, Class of 2030",
+  "n": "Aditya Kumar Jha",
+  "f": false,
+  "q": "What started as a desire to do something outside routine schoolwork grew into a computational project using patient datasets to identify biomarkers for lung cancer. My mentor, an AstraZeneca researcher, encouraged me to try a dry-lab approach I'd never used before. I built my Stanford application around the honest constraints and time pressure I worked under to learn coding, and now I'm building a computational biology startup to take this work even further."
+ },
+ {
+  "s": "Dartmouth College, Class of 2030",
+  "n": "Sharon Chang",
+  "f": false,
+  "q": "Seeking research more technical than what my high school offered, I explored how nanotechnology could be applied to microRNA therapeutics. My mentor, an Oxford Ph.D. candidate, helped me navigate microRNA's complex role in gene expression and prepared my paper for publication. Highlighting the scope of this research and my mentor's credentials in my Early Decision application gave me the confidence that I can contribute to college-level research at Dartmouth."
+ },
+ {
+  "s": "Harvard University, Class of 2030",
+  "n": "Francesco Morganti",
+  "f": true,
+  "q": "Volunteering with Ukrainian refugees in Italy changed my life and became the foundation for my qualitative study on their assimilation into Italian society. My mentor helped me design interviews, and speaking directly with the refugees made the research feel incredibly real. My paper was published in the Journal of Ukrainian Studies, earning me a recommendation letter from a Harvard professor."
+ },
+ {
+  "s": "Cornell University, Class of 2030",
+  "n": "Enzo Mitjavila",
+  "f": false,
+  "q": "Growing up watching Formula One with my dad inspired a research project on the sport's 2026 aerodynamic regulation changes. My mentor, a Georgia Tech Ph.D., taught me how to use SimScale, an advanced computational fluid dynamics tool, to model wake effects between cars. I built my 'Why Cornell' essay around this project."
+ },
+ {
+  "s": "Brown University, Class of 2030",
+  "n": "Matteo Chirazi",
+  "f": false,
+  "q": "Living in post-war Lebanon, I researched how reinforced concrete buildings could be made more resilient against war damage and seismic stress. My mentor (a University of Melbourne Ph.D. candidate) helped me turn that broad motivation into a solid theoretical framework. I highlighted this research in my application, and I plan to continue this work through Brown's Open Curriculum."
+ },
+ {
+  "s": "Columbia University, Class of 2030",
+  "n": "Hiba Noureddine",
+  "f": false,
+  "q": "My Lumiere mentor's recommendation for Columbia helped a lot, because she knew where I would fit well."
+ }
+];
+  const esc = t => t.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const uniLogos = [['Boston University','bu'],['Brown','brown'],['Columbia','columbia'],['Cornell','cornell'],['Dartmouth','dartmouth'],['Harvard','harvard'],['New York University','nyu'],['Princeton','princeton'],['Stanford','stanford'],['Berkeley','berkeley'],['Pennsylvania','penn'],['Southern California','usc'],['Yale','yale']];
+  const logoFor = s => (uniLogos.find(([k]) => s.includes(k)) || [])[1];
+  const uniName = s => s.split(', Class of')[0];
+  document.getElementById('quotes').innerHTML = quotes.map(x => `
+    <figure class="quote${x.f ? ' feature' : ''}">
+      ${logoFor(x.s) ? `<img class="uni${['brown','cornell','dartmouth','stanford','yale'].includes(logoFor(x.s)) ? ' slim' : ''}" src="unilogos/${logoFor(x.s)}.png" alt="${esc(uniName(x.s))} logo" loading="lazy">` : ''}
+      <div class="school">Accepted to ${esc(x.s)}</div>
+      <blockquote>"${esc(x.q)}"</blockquote>
+      <cite>${esc(x.n)}</cite>
+    </figure>`).join('');
+
+  const inPreview = false;
+
+  const video = document.getElementById('video');
+  document.getElementById('play').addEventListener('click', () => {
+    if (inPreview) { document.getElementById('vnote').hidden = false; return; }
+    const f = document.createElement('iframe');
+    f.src = 'https://player.vimeo.com/video/1248970795?h=a2b90fd7ab&autopause=0&autoplay=1&player_id=0&app_id=58479';
+    f.allow = 'autoplay; fullscreen; picture-in-picture';
+    f.title = 'Lumiere Research Scholar Program video';
+    video.replaceChildren(f);
+  });
+
+  const box = document.getElementById('formbox');
+  const tally = document.getElementById('tally');
+  const FORM = {"pages": [{"title": "About you", "items": [{"k": "p", "t": "Work 1:1 with a PhD mentor and write your own research paper. This takes about 8 minutes. Every application is read by our admissions team.", "hidden": false}, {"k": "q", "t": "What is your full name?", "help": [], "type": "INPUT_TEXT", "opts": [], "ph": "First and last name", "req": true, "hidden": false}, {"k": "q", "t": "What is your email?", "help": ["We send your decision here, so please double check it."], "type": "INPUT_EMAIL", "opts": [], "ph": "you@example.com", "req": true, "hidden": false}, {"k": "q", "t": "What is your phone number?", "help": ["Include your country code. WhatsApp is best."], "type": "INPUT_PHONE_NUMBER", "opts": [], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Which grade are you in?", "help": ["In grades 6 to 8? Apply to our <a href=\"https://airtable.com/appK9HemdsQBzVefU/shrNoOieWVQDjjDGQ\" target=\"_blank\" rel=\"noopener noreferrer\">Junior Explorer Program</a> instead."], "type": "DROPDOWN_OPTION", "opts": ["9th", "10th", "11th", "12th", "Gap Year", "University - First Year", "University - Second Year", "University - Third Year", "University - Fourth Year", "Other"], "ph": "", "req": true, "hidden": false}], "button": null}, {"title": "School and family", "items": [{"k": "q", "t": "What school do you go to?", "help": ["Your current or most recent school or university."], "type": "INPUT_TEXT", "opts": [], "ph": "School name", "req": true, "hidden": false}, {"k": "q", "t": "What is your most recent GPA or grade?", "help": ["Include the maximum, for example 3.7/4.0, 38/45 IB or 92%."], "type": "INPUT_TEXT", "opts": [], "ph": "3.7/4.0", "req": true, "hidden": false}, {"k": "q", "t": "Which country do you live in?", "help": [], "type": "DROPDOWN_OPTION", "opts": ["Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil", "Brunei", "Bulgaria", "Burkina Faso", "Burma", "Burundi", "Cambodia", "Cameroon", "Canada", "Cape Verde", "Central African Republic", "Chad", "Chile", "China", "Colombia", "Comoros", "Costa Rica", "Croatia", "Cuba", "Cyprus", "Czech Republic", "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia", "Fiji", "Finland", "France", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Greece", "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Honduras", "Hong Kong (China)", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau (China)", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Namibia", "Nauru", "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria", "North Korea", "Norway", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Poland", "Portugal", "Puerto Rico", "Qatar", "Republic of the Congo", "Romania", "Russia", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Saudi Arabia", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Swaziland", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Yemen", "Zambia", "Zimbabwe", "Other"], "ph": "Select a country", "req": true, "hidden": false}, {"k": "q", "t": "Which country or countries are you a citizen of?", "help": [], "type": "MULTI_SELECT_OPTION", "opts": ["Afghanistan", "Albania", "Algeria", "Andorra", "Angola", "Antigua and Barbuda", "Argentina", "Armenia", "Australia", "Austria", "Azerbaijan", "Bahamas", "Bahrain", "Bangladesh", "Barbados", "Belarus", "Belgium", "Belize", "Benin", "Bhutan", "Bolivia", "Bosnia and Herzegovina", "Botswana", "Brazil", "Brunei", "Bulgaria", "Burkina Faso", "Burma", "Burundi", "Cambodia", "Cameroon", "Canada", "Cape Verde", "Central African Republic", "Chad", "Chile", "China", "Colombia", "Comoros", "Costa Rica", "Croatia", "Cuba", "Cyprus", "Czech Republic", "Democratic Republic of the Congo", "Denmark", "Djibouti", "Dominica", "Dominican Republic", "Ecuador", "Egypt", "El Salvador", "Equatorial Guinea", "Eritrea", "Estonia", "Ethiopia", "Fiji", "Finland", "France", "Gabon", "Gambia", "Georgia", "Germany", "Ghana", "Greece", "Grenada", "Guatemala", "Guinea", "Guinea-Bissau", "Guyana", "Haiti", "Honduras", "Hong Kong (China)", "Hungary", "Iceland", "India", "Indonesia", "Iran", "Iraq", "Ireland", "Israel", "Italy", "Ivory Coast", "Jamaica", "Japan", "Jordan", "Kazakhstan", "Kenya", "Kiribati", "Kosovo", "Kuwait", "Kyrgyzstan", "Laos", "Latvia", "Lebanon", "Lesotho", "Liberia", "Libya", "Liechtenstein", "Lithuania", "Luxembourg", "Macau (China)", "Macedonia", "Madagascar", "Malawi", "Malaysia", "Maldives", "Mali", "Malta", "Marshall Islands", "Mauritania", "Mauritius", "Mexico", "Moldova", "Monaco", "Mongolia", "Montenegro", "Morocco", "Mozambique", "Namibia", "Nauru", "Nepal", "Netherlands", "New Zealand", "Nicaragua", "Niger", "Nigeria", "North Korea", "Norway", "Oman", "Pakistan", "Palau", "Palestine", "Panama", "Papua New Guinea", "Paraguay", "Peru", "Philippines", "Poland", "Portugal", "Puerto Rico", "Qatar", "Republic of the Congo", "Romania", "Russia", "Rwanda", "Saint Kitts and Nevis", "Saint Lucia", "Saint Vincent and the Grenadines", "Samoa", "San Marino", "Saudi Arabia", "Senegal", "Serbia", "Seychelles", "Sierra Leone", "Singapore", "Slovakia", "Slovenia", "Solomon Islands", "Somalia", "South Africa", "South Korea", "South Sudan", "Spain", "Sri Lanka", "Sudan", "Suriname", "Swaziland", "Sweden", "Switzerland", "Syria", "Taiwan", "Tajikistan", "Tanzania", "Thailand", "Timor-Leste", "Togo", "Tonga", "Trinidad and Tobago", "Tunisia", "Turkey", "Turkmenistan", "Tuvalu", "Uganda", "Ukraine", "United Arab Emirates", "United Kingdom", "United States", "Uruguay", "Uzbekistan", "Vanuatu", "Vatican City", "Venezuela", "Vietnam", "Yemen", "Zambia", "Zimbabwe", "Other"], "ph": "", "req": true, "hidden": false}, {"k": "p", "t": "We share the decision and next steps with your parent or guardian too.", "hidden": false}, {"k": "q", "t": "Parent or guardian's full name", "help": [], "type": "INPUT_TEXT", "opts": [], "ph": "Full name", "req": true, "hidden": false}, {"k": "q", "t": "Parent or guardian's email", "help": [], "type": "INPUT_EMAIL", "opts": [], "ph": "parent@example.com", "req": true, "hidden": false}, {"k": "q", "t": "Parent or guardian's phone number", "help": [], "type": "INPUT_PHONE_NUMBER", "opts": [], "ph": "", "req": true, "hidden": false}], "button": null}, {"title": "Your program", "items": [{"k": "q", "t": "Which program are you applying for?", "help": ["All programs pair you 1:1 with a mentor. Shortlisted applicants get an interview."], "type": "MULTIPLE_CHOICE_OPTION", "opts": ["Individual Research Program (12 weeks, $3,390)", "Premium Research & Publication Program (16 to 20 weeks, $6,950)", "Research Fellowship (6 to 12 months, $10,990)", "Professor Premium Publication Program (16 to 20 weeks, $10,990)"], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Which cohort do you want to join?", "help": [], "type": "MULTIPLE_CHOICE_OPTION", "opts": ["2026 Winter II Cohort (apply by Dec 27, starts Jan 18, 2027)"], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Do you need to apply for need-based financial aid?", "help": ["Financial aid is only available for the Individual Research Program. It is for families earning under $80,000 a year (US and other high-income countries) or under $20,000 a year (lower-income countries). Saying yes puts you in a competitive pool."], "type": "MULTIPLE_CHOICE_OPTION", "opts": ["Yes", "No"], "ph": "", "req": true, "hidden": true}], "button": null}, {"title": "Your research", "items": [{"k": "q", "t": "Which research areas interest you?", "help": ["Pick one or two. We use this to match you with the right mentor."], "type": "MULTI_SELECT_OPTION", "opts": ["Aerospace Engineering", "Architecture", "Arts", "Biology", "Business, Entrepreneurship, & Strategy", "Chemistry", "Classics", "Computer Science", "Data Science", "Dentistry", "Economics", "Education", "Engineering (not Aerospace Engineering)", "Environmental Science", "Gender Studies & Inequality", "History & Civilizations", "International Relations & Government", "Law/Legal Research", "Linguistics", "Literature", "Mathematics", "Medicine & Public Health", "Neuroscience & Neurobiology", "Philosophy", "Physics & Astrophysics", "Psychology", "Public Policy", "Robotics", "Sociology & Anthropology", "Veterinary Science", "Other"], "ph": "Pick one or two areas", "req": true, "hidden": false, "max": 2}, {"k": "q", "t": "Why are you interested in these areas?", "help": ["300 words or less. Be specific: a class, a book, a problem you noticed."], "type": "TEXTAREA", "opts": [], "ph": "I got interested in...", "req": true, "hidden": false, "maxc": 2200}, {"k": "q", "t": "Why are you a good candidate for the program?", "help": ["300 words or less. Mention any coursework, projects or experience in your area."], "type": "TEXTAREA", "opts": [], "ph": "I would be a strong fit because...", "req": true, "hidden": false, "maxc": 2200}], "button": "Submit application"}, {"title": "Last step", "items": [{"k": "q", "t": "How did you hear about Lumiere?", "help": [], "type": "DROPDOWN_OPTION", "opts": ["Parent/Relative", "Friend/Classmate", "School Counselor", "Education Consultant", "Social Media", "Influencer(s)", "AI Tools", "Essay Contest", "Email", "Blogs on the internet", "Other (Please elaborate in the field below)"], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Who or what led you here?", "help": ["A counselor or organization name, a friend&#39;s name, or a referral code. If it was ChatGPT, write ChatGPT."], "type": "INPUT_TEXT", "opts": [], "ph": "e.g. Mr. Johnson of Johnson Education", "req": true, "hidden": false}, {"k": "q", "t": "Have you entered a Lumiere-affiliated competition?", "help": ["For example the Lumiere Scholars Essay Award, Junior Scholars Essay Contest or Yale Review of International Studies Essay Prize."], "type": "MULTIPLE_CHOICE_OPTION", "opts": ["Yes, I have won an award", "Yes, I am waiting for a result", "No, I have not"], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Do you work with a private counselor outside of school?", "help": [], "type": "MULTIPLE_CHOICE_OPTION", "opts": ["Yes", "No"], "ph": "", "req": true, "hidden": false}, {"k": "q", "t": "Anything else we should know?", "help": [], "type": "TEXTAREA", "opts": [], "ph": "Optional", "req": false, "hidden": false}], "button": null}, {"title": "", "items": [{"k": "h", "t": "Your application is in review."}, {"k": "p", "t": "Thank you for applying to the Lumiere Research Scholar Program. Every application is read by our admissions team.<br><br><b>What happens next</b><br>1. A confirmation email is on its way. If it is not there in a few minutes, check your spam folder.<br>2. Our team reviews your application. Shortlisted applicants are invited to an interview.<br>3. After the interview, we match you with a mentor and send your decision.<br><br>Questions? Reply to your confirmation email and our team will help.", "hidden": false}], "button": null}], "start": "Start application"};
+  const renderPreview = (box) => {
+    const pages = FORM.pages.filter(p => p.items.some(it => it.k === 'q'));
+    const thanks = FORM.pages.find(p => !p.items.some(it => it.k === 'q'));
+    const state = { step: 0, all: false, program: null };
+    const esc = t => String(t).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    let uid = 0;
+    const field = (q) => {
+      const id = 'fq' + (++uid);
+      let ctl = '';
+      const ph = q.ph ? ` placeholder="${esc(q.ph)}"` : '';
+      switch (q.type) {
+        case 'INPUT_TEXT': ctl = `<input id="${id}" type="text"${ph}>`; break;
+        case 'INPUT_EMAIL': ctl = `<input id="${id}" type="email"${ph}>`; break;
+        case 'INPUT_PHONE_NUMBER': ctl = `<input id="${id}" type="tel" placeholder="+1 201 555 0123">`; break;
+        case 'TEXTAREA': ctl = `<textarea id="${id}" rows="5"${ph}${q.maxc ? ` maxlength="${q.maxc}"` : ''}></textarea>${q.maxc ? `<div class="fp-count"><span>0</span> / ${q.maxc} characters</div>` : ''}`; break;
+        case 'DROPDOWN_OPTION':
+          ctl = `<select id="${id}"><option value="">${esc(q.ph || 'Select an option')}</option>${q.opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>`; break;
+        case 'MULTIPLE_CHOICE_OPTION':
+          ctl = `<div class="fp-radios" role="radiogroup">${q.opts.map((o, i) => `<label class="fp-opt"><input type="radio" name="${id}" value="${i}"><span>${esc(o)}</span></label>`).join('')}</div>`; break;
+        case 'MULTI_SELECT_OPTION':
+          if (q.opts.length > 40) {
+            ctl = `<div class="fp-multi"><input class="fp-search" type="search" placeholder="Search countries"><div class="fp-list">${q.opts.map(o => `<label><input type="checkbox" value="${esc(o)}"> ${esc(o)}</label>`).join('')}</div><div class="fp-picked">None selected</div></div>`;
+          } else {
+            ctl = `<div class="fp-chips"${q.max ? ` data-max="${q.max}"` : ''}>${q.opts.map(o => `<label class="fp-chip"><input type="checkbox" value="${esc(o)}"><span>${esc(o)}</span></label>`).join('')}</div>`;
+          }
+          break;
+      }
+      const prog = /program are you applying/i.test(q.t) ? ' data-program' : '';
+      const aid = q.hidden ? ' data-aid' : '';
+      return `<div class="fp-q"${prog}${aid}>
+        <label class="fp-title" for="${id}">${esc(q.t)}${q.req ? ' <b aria-label="required">*</b>' : ''}</label>
+        ${q.hidden ? '<div class="fp-cond">Shown only when the Individual Research Program is picked</div>' : ''}
+        ${q.help.map(h => `<div class="fp-help">${h}</div>`).join('')}
+        ${ctl}
+      </div>`;
+    };
+    const pageHTML = (p, i) => `<div class="fp-page" data-page="${i}">
+        <div class="fp-ptitle"><span>Step ${i + 1} of ${pages.length}</span>${esc(p.title)}</div>
+        ${p.items.map(it => it.k === 'q' ? field(it) : (it.k === 'p' ? `<p class="fp-text">${it.t}</p>` : '')).join('')}
+      </div>`;
+    box.innerHTML = `<div class="fp">
+      <div class="fp-note">This is a working copy of the live Tally form, with every question and option. Nothing you type here is sent. On the website, the real form loads in this spot. <a href="https://growth.lumiere-education.com/application" target="_blank" rel="noopener">Open the live form</a></div>
+      <div class="fp-top">
+        <div class="fp-bar" aria-hidden="true"><i></i></div>
+        <button type="button" class="fp-toggle">Show all steps</button>
+      </div>
+      <div class="fp-pages">${pages.map(pageHTML).join('')}
+        <div class="fp-page fp-thanks" data-page="done">${thanks ? thanks.items.map(it => it.k === 'h' ? `<h3>${esc(it.t)}</h3>` : `<p>${it.t}</p>`).join('') : ''}<p class="fp-sent">Preview only. Nothing was sent.</p></div>
+      </div>
+      <div class="fp-nav">
+        <button type="button" class="fp-back btn line">Back</button>
+        <button type="button" class="fp-next btn">Next</button>
+      </div>
+    </div>`;
+    const root = box.querySelector('.fp');
+    const els = [...root.querySelectorAll('.fp-page')];
+    const back = root.querySelector('.fp-back'), next = root.querySelector('.fp-next');
+    const bar = root.querySelector('.fp-bar i'), toggle = root.querySelector('.fp-toggle');
+    const aidQ = root.querySelector('[data-aid]');
+    const syncAid = () => { if (aidQ) aidQ.hidden = !(state.all || state.program === '0'); };
+    const show = () => {
+      root.classList.toggle('all', state.all);
+      els.forEach(el => {
+        const p = el.dataset.page;
+        el.hidden = state.all ? p === 'done' : String(state.step) !== p && !(state.step === 'done' && p === 'done');
+      });
+      const n = pages.length, s = state.step === 'done' ? n : state.step;
+      bar.style.width = (state.all ? 100 : Math.round(s / n * 100)) + '%';
+      back.hidden = state.all || state.step === 0 || state.step === 'done';
+      next.hidden = state.all;
+      next.textContent = state.step === 'done' ? 'Start again' : (state.step === n - 1 ? 'Submit application' : 'Next');
+      toggle.textContent = state.all ? 'Show one step at a time' : 'Show all steps';
+      syncAid();
+    };
+    next.addEventListener('click', () => {
+      state.step = state.step === 'done' ? 0 : (state.step === pages.length - 1 ? 'done' : state.step + 1);
+      show(); root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    back.addEventListener('click', () => { state.step = Math.max(0, state.step - 1); show(); });
+    toggle.addEventListener('click', () => { state.all = !state.all; if (state.step === 'done') state.step = 0; show(); });
+    root.querySelectorAll('[data-program] input[type=radio]').forEach(r => r.addEventListener('change', () => { state.program = r.value; syncAid(); }));
+    root.querySelectorAll('textarea[maxlength]').forEach(t => t.addEventListener('input', () => { t.nextElementSibling.querySelector('span').textContent = t.value.length; }));
+    root.querySelectorAll('.fp-chips[data-max]').forEach(g => g.addEventListener('change', () => {
+      const max = +g.dataset.max, boxes = [...g.querySelectorAll('input')], on = boxes.filter(b => b.checked).length;
+      boxes.forEach(b => { b.disabled = !b.checked && on >= max; });
+    }));
+    root.querySelectorAll('.fp-multi').forEach(m => {
+      const s = m.querySelector('.fp-search'), labels = [...m.querySelectorAll('.fp-list label')], picked = m.querySelector('.fp-picked');
+      s.addEventListener('input', () => { const v = s.value.toLowerCase(); labels.forEach(l => { l.hidden = !l.textContent.toLowerCase().includes(v); }); });
+      m.addEventListener('change', () => { const v = labels.filter(l => l.querySelector('input').checked).map(l => l.textContent.trim()); picked.textContent = v.length ? 'Selected: ' + v.join(', ') : 'None selected'; });
+    });
+    show();
+  };
+  if (inPreview) {
+    renderPreview(box);
+  } else {
+    tally.src = tally.dataset.tallySrc;
+    const s = document.createElement('script');
+    s.src = 'https://tally.so/widgets/embed.js';
+    s.onload = () => window.Tally && window.Tally.loadEmbeds();
+    document.body.appendChild(s);
+  }
+}
+</script>
+</body>
+</html>
