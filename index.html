@@ -89,6 +89,24 @@ nav .btn { padding: 9px 18px; font-size: 14px; }
 .vnote a { color: var(--crimson); font-weight: 700; }
 .video-cap { font-size: 14px; color: var(--muted); }
 
+/* mobile: no top bar, and the video sits right under the headline so it shows without scrolling */
+@media (max-width: 760px) {
+  nav { display: none; }
+  #apply { scroll-margin-top: 16px; }
+  .hero { padding: 28px 0 44px; }
+  .hero-grid { display: flex; flex-direction: column; gap: 0; }
+  .hero-copy { display: contents; }
+  .hero .eyebrow { order: 1; font-size: 11px; letter-spacing: .16em; }
+  .hero h1 { order: 2; font-size: 34px; margin-top: 10px; }
+  .hero .sub { order: 3; font-size: 17px; margin-top: 10px; }
+  .video-col { order: 4; margin-top: 20px; gap: 8px; }
+  .video-head { display: none; }
+  .video .pbtn { width: 64px; height: 64px; margin: -32px 0 0 -32px; }
+  .hero .cta { order: 5; margin-top: 22px; }
+  .hero .cta .btn { width: 100%; justify-content: center; }
+  .hero-stats { order: 6; margin-top: 28px; }
+}
+
 /* admitted class */
 .admitted { padding-bottom: 0; }
 .admitted-head .h2 { max-width: 760px; margin-left: auto; margin-right: auto; }
